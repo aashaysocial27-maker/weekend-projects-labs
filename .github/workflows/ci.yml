@@ -1,0 +1,25 @@
+name: ci
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+        env: {LLMLAB_OFFLINE: "1", LLMLAB_NO_LAUNCH: "1"}
+      - name: Install as a package in a clean venv and mount every project in a host playground
+        run: |
+          python -m venv /tmp/clean && /tmp/clean/bin/pip install -q .
+          cd /tmp && LLMLAB_OFFLINE=1 /tmp/clean/bin/python -c "
+          import gradio as gr
+          from wklab import catalog
+          with gr.Blocks() as host:
+              for pid in catalog.built():
+                  m = catalog.module(pid)
+                  with gr.Tab(m.META['title']):
+                      m.build_ui()
+                  assert all(r['ok'] for r in m.acceptance()), pid
+          print('ok', catalog.built())"
