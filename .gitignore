@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.gradio/
+*.db
+*.db-wal
+*.db-shm
+build/
+dist/
+*.egg-info/
+.venv/
+.env

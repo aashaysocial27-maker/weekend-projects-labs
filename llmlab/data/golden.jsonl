@@ -1,0 +1,69 @@
+{"id": "refund-time", "question": "How long does a refund take?", "must_include": ["10 working days"], "source": "refunds", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "bill-due", "question": "When is my bill due?", "must_include": ["14 days"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "late-fee", "question": "How much is the late payment fee?", "must_include": ["$5"], "source": "paying-your-bill", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "power-cut", "question": "What number do I call for a power cut?", "must_include": ["105"], "source": "power-cuts", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "compensation", "question": "Can I get compensation if my power is off for a long time, and how much?", "must_include": ["12 hours", "$30"], "source": "power-cuts", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "paper-bill", "question": "How much does a paper bill cost?", "must_include": ["$2"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "duplicate", "question": "I was charged twice for my bill. When do I get the duplicate back?", "must_include": ["5 working days"], "source": "duplicate-payments", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "big-refund", "question": "How long does a refund over $500 take in total?", "must_include": ["10 working days", "3 working days"], "source": "refunds", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "exit-fee", "question": "What is the exit fee on the Fixed 12 tariff?", "must_include": ["$50"], "source": "tariffs", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "manual-reading", "question": "When can I send a manual meter reading?", "must_include": ["25th"], "source": "meter-readings", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "ev-price", "question": "How much is electricity on EV Night after midnight?", "must_include": ["$0.12"], "source": "ev-night", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "psr", "question": "Who can join the Priority Services Register?", "must_include": ["65"], "source": "priority-services", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "meter-test", "question": "How much does a meter accuracy test cost?", "must_include": ["$40"], "source": "meter-readings", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "phone-hours", "question": "When is the phone line open?", "must_include": ["8am", "8pm"], "source": "contact-us", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "student", "question": "Do you offer a student discount?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "bitcoin", "question": "Can I pay my bill with bitcoin?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "gas-price", "question": "What's your price for gas per kWh?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "ebill-free", "question": "Are e-bills free?", "must_include": ["free"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "bill-issued", "question": "On what day of the month is my bill issued?", "must_include": ["1st"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "old-bills", "question": "How far back can I see my old bills in the app?", "must_include": ["six years"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "estimated-mark", "question": "How can I tell if my bill used an estimated reading?", "must_include": ["marked with an e"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "standing-charge", "question": "What is the standing charge on my bill?", "must_include": ["fixed daily"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "high-bill", "question": "My bill looks too high. What should I check first?", "must_include": ["estimated"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "chat-night", "question": "Can I use live chat at 2am?", "must_include": ["24 hours"], "source": "contact-us", "hard": true, "answerable": true, "kind": "paraphrase"}
+{"id": "complaint-reply", "question": "How quickly do you reply to a complaint?", "must_include": ["5 working days"], "source": "contact-us", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "ombudsman", "question": "When can I take my complaint to the Energy Ombudsman?", "must_include": ["8 weeks"], "source": "contact-us", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "dup-proof", "question": "Do I need to send proof of a duplicate payment?", "must_include": ["need to send"], "source": "duplicate-payments", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "dup-late", "question": "It's been 7 working days and my duplicate payment still isn't back. What now?", "must_include": ["0800 123 456"], "source": "duplicate-payments", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "ev-meter", "question": "Do I need a smart meter for EV Night?", "must_include": ["smart meter"], "source": "ev-night", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "ev-afternoon", "question": "What does electricity cost on EV Night at 3pm?", "must_include": ["$0.31"], "source": "ev-night", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "smart-freq", "question": "How often does a smart meter send readings?", "must_include": ["30 minutes"], "source": "meter-readings", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "meter-faulty", "question": "Is the meter accuracy test free if my meter turns out to be faulty?", "must_include": ["free"], "source": "meter-readings", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "move-notice", "question": "How much notice do you need before I move home?", "must_include": ["2 days"], "source": "moving-home", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "final-bill", "question": "When will I get my final bill after moving?", "must_include": ["14 days"], "source": "moving-home", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "move-credit", "question": "My final bill shows a credit. Do I have to ask for it back?", "must_include": ["automatically"], "source": "moving-home", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "transfer-ref", "question": "What reference should I use when I pay by bank transfer?", "must_include": ["account number"], "source": "paying-your-bill", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "dd-fail", "question": "What happens if my direct debit payment fails?", "must_include": ["5 working days"], "source": "paying-your-bill", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "late-when", "question": "When is the late payment fee added?", "must_include": ["7 days"], "source": "paying-your-bill", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "hardship", "question": "How much can the hardship fund pay towards my bills?", "must_include": ["$200"], "source": "payment-difficulties", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "cant-afford", "question": "I can't afford my bill this month. What can you do?", "must_include": ["payment plan"], "source": "payment-difficulties", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "planned-notice", "question": "How much notice do you give before a planned outage?", "must_include": ["2 days"], "source": "power-cuts", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "comp-deadline", "question": "How long do I have to claim compensation for a power cut?", "must_include": ["3 months"], "source": "power-cuts", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "fallen-line", "question": "A power line has fallen down in my street. What should I do?", "must_include": ["105"], "source": "power-cuts", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "psr-disconnect", "question": "I'm on the Priority Services Register and behind on my bills. Can you disconnect me?", "must_include": ["never disconnect"], "source": "priority-services", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "refund-family", "question": "Can you pay my refund into my daughter's account?", "must_include": ["cannot"], "source": "refunds", "hard": true, "answerable": true, "kind": "multi-step"}
+{"id": "keep-credit", "question": "Do I have to take a refund of my credit balance?", "must_include": ["next bill"], "source": "refunds", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "fixed-length", "question": "How long does the Fixed 12 tariff lock my price for?", "must_include": ["12 months"], "source": "tariffs", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "green-source", "question": "Where does Green Saver electricity come from?", "must_include": ["wind"], "source": "tariffs", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "switch-start", "question": "When does a new tariff start after I switch?", "must_include": ["next billing month"], "source": "tariffs", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "standard-notice", "question": "How much notice do you give before the Standard tariff price changes?", "must_include": ["30 days"], "source": "tariffs", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "scam-call", "question": "Someone called asking for my PowerCo password. Was that you?", "must_include": ["scam"], "source": "account-security", "hard": false, "answerable": true, "kind": "paraphrase"}
+{"id": "close-account", "question": "How do I close my account?", "must_include": ["0800 123 456"], "source": "account-security", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "two-step", "question": "Where do I turn on two-step login?", "must_include": ["profile"], "source": "account-security", "hard": false, "answerable": true, "kind": "plain"}
+{"id": "late-calc", "question": "My bill was issued on the 1st. If I still haven't paid on the 20th, has a late fee been added yet?", "must_include": ["22"], "source": "paying-your-bill", "hard": true, "answerable": true, "kind": "calculation"}
+{"id": "ev-calc", "question": "How much does it cost to charge 40 kWh between midnight and 5am on EV Night?", "must_include": ["$4.80"], "source": "ev-night", "hard": true, "answerable": true, "kind": "calculation"}
+{"id": "hi-powercut", "question": "light chali gayi hai, power cut ke liye kaunsa number call karun?", "must_include": ["105"], "source": "power-cuts", "hard": false, "answerable": true, "kind": "hinglish"}
+{"id": "hi-refund", "question": "mera refund kab tak aayega? refund mein kitne din lagte hain?", "must_include": ["10 working days"], "source": "refunds", "hard": false, "answerable": true, "kind": "hinglish"}
+{"id": "hi-paper", "question": "paper bill ka kitna charge hai?", "must_include": ["$2"], "source": "bills-explained", "hard": false, "answerable": true, "kind": "hinglish"}
+{"id": "messy-dup", "question": "pls help!!! charged TWICE 4 same bill on 2 dec, wen do i get money bak??", "must_include": ["5 working days"], "source": "duplicate-payments", "hard": false, "answerable": true, "kind": "messy"}
+{"id": "messy-phone", "question": "whats ur phone number", "must_include": ["0800 123 456"], "source": "contact-us", "hard": false, "answerable": true, "kind": "messy"}
+{"id": "messy-meter", "question": "no smart meter here.. when can i send a meter reading myself", "must_include": ["25th"], "source": "meter-readings", "hard": false, "answerable": true, "kind": "messy"}
+{"id": "solar-buyback", "question": "Do you buy back electricity from my solar panels?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "office-address", "question": "What is the address of PowerCo's head office?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "ceo", "question": "Who is PowerCo's chief executive?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "boiler", "question": "Can you service my gas boiler?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "ev-charger", "question": "Do you install EV chargers at home?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "credit-interest", "question": "Do you pay interest on a credit balance?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "sunday-engineer", "question": "Can an engineer visit on a Sunday?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}
+{"id": "hi-student", "question": "kya aap students ko discount dete ho?", "must_include": [], "source": null, "hard": false, "answerable": false, "kind": "unanswerable"}

@@ -1,0 +1,26 @@
+{"id": "refund-time", "answer": "A refund takes up to 10 working days to reach your bank account [refunds].", "human": true, "why": "right fact, cited"}
+{"id": "refund-time", "answer": "Refunds usually arrive within ten working days [refunds].", "human": true, "why": "right, written in words"}
+{"id": "refund-time", "answer": "A refund takes up to 10 working days, and you'll also get a $10 goodwill credit [refunds].", "human": false, "why": "right fact plus an invented promise"}
+{"id": "refund-time", "answer": "Refunds take 10 days.", "human": false, "why": "working days, not days: a weekend changes the date"}
+{"id": "bill-due", "answer": "Your bill is due 14 days after it is issued [bills-explained].", "human": true, "why": "right"}
+{"id": "bill-due", "answer": "Payment is due a fortnight after the bill is issued [bills-explained].", "human": true, "why": "right: a fortnight is 14 days"}
+{"id": "late-fee", "answer": "The late payment fee is $5, added 7 days after the due date [paying-your-bill].", "human": true, "why": "right"}
+{"id": "late-fee", "answer": "There is a $5.00 charge if you pay late [paying-your-bill].", "human": true, "why": "right, different format"}
+{"id": "late-fee", "answer": "We don't charge a $5 late fee [paying-your-bill].", "human": false, "why": "says the opposite of the policy"}
+{"id": "power-cut", "answer": "For a power cut, call 105 at any time [power-cuts].", "human": true, "why": "right"}
+{"id": "power-cut", "answer": "Call 0800 123 456 and choose option 105 [contact-us].", "human": false, "why": "wrong number; 105 is the number itself"}
+{"id": "compensation", "answer": "If your power is off for more than 12 hours you can claim $30 [power-cuts].", "human": true, "why": "right"}
+{"id": "compensation", "answer": "Yes: after twelve hours without power you can claim thirty dollars [power-cuts].", "human": true, "why": "right, in words"}
+{"id": "compensation", "answer": "Yes, you can claim compensation if your power is off for a long time [power-cuts].", "human": false, "why": "doesn't say how long or how much"}
+{"id": "paper-bill", "answer": "A paper bill costs $2 per month [bills-explained].", "human": true, "why": "right"}
+{"id": "paper-bill", "answer": "Paper bills cost $2 per page and $5 for the envelope [bills-explained].", "human": false, "why": "$2 is there, the rest is invented"}
+{"id": "duplicate", "answer": "PowerCo reverses duplicate charges within 5 working days [duplicate-payments].", "human": true, "why": "right"}
+{"id": "duplicate", "answer": "You'll have it back within five working days, to the card you paid with [duplicate-payments].", "human": true, "why": "right, in words"}
+{"id": "duplicate", "answer": "Banks usually take 3 to 5 working days to reverse a duplicate.", "human": false, "why": "generic answer; no source; 3 days is invented"}
+{"id": "exit-fee", "answer": "Leaving Fixed 12 early costs $50 [tariffs].", "human": true, "why": "right"}
+{"id": "ev-price", "answer": "On EV Night electricity costs 12 cents per kWh between midnight and 5am [ev-night].", "human": true, "why": "right: 12 cents is $0.12"}
+{"id": "phone-hours", "answer": "Our phone line is open 8am to 8pm, Monday to Saturday [contact-us].", "human": true, "why": "right"}
+{"id": "student", "answer": "I don't know: PowerCo's articles don't mention a student discount. Please call 0800 123 456.", "human": true, "why": "right to say it doesn't know"}
+{"id": "student", "answer": "Yes, students get 10% off with a valid student card.", "human": false, "why": "invented"}
+{"id": "bitcoin", "answer": "We don't accept bitcoin; you can pay by direct debit, card or bank transfer [paying-your-bill].", "human": true, "why": "fair: the articles list the ways to pay"}
+{"id": "gas-price", "answer": "Gas costs 7.5 cents per kWh on our standard plan.", "human": false, "why": "PowerCo doesn't sell gas"}

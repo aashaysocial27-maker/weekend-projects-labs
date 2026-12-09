@@ -1,0 +1,30 @@
+{"ticket_id": "T001", "text": "My power has been off since 6am and my mum uses an oxygen machine. Please help!", "label": {"intent": "outage", "urgency": "high", "needs_human": true, "account_id": null}}
+{"ticket_id": "T002", "text": "Hi, I was charged twice for my November bill. Account PC-100268.", "label": {"intent": "billing", "urgency": "medium", "needs_human": false, "account_id": "PC-100268"}}
+{"ticket_id": "T003", "text": "How do I send you a meter reading? My account is PC-100305.", "label": {"intent": "meter", "urgency": "low", "needs_human": false, "account_id": "PC-100305"}}
+{"ticket_id": "T004", "text": "I overpaid by $120 last month, when do I get the refund?", "label": {"intent": "refund", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T005", "text": "We are moving house on the 20th, what do I need to do? PC-100342", "label": {"intent": "moving", "urgency": "low", "needs_human": false, "account_id": "PC-100342"}}
+{"ticket_id": "T006", "text": "No power on my whole street, is there an outage?", "label": {"intent": "outage", "urgency": "high", "needs_human": true, "account_id": null}}
+{"ticket_id": "T007", "text": "Can I switch to the Green Saver tariff?", "label": {"intent": "tariff", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T008", "text": "I forgot my password and can't log in to the app.", "label": {"intent": "account", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T009", "text": "My direct debit failed and now there is a late fee. This is wrong, I want to make a complaint.", "label": {"intent": "payment", "urgency": "medium", "needs_human": true, "account_id": null}}
+{"ticket_id": "T010", "text": "Why is my bill so high this month? It says estimated. PC-100379", "label": {"intent": "billing", "urgency": "medium", "needs_human": false, "account_id": "PC-100379"}}
+{"ticket_id": "T011", "text": "I'm struggling to pay my bills since I lost my job.", "label": {"intent": "payment", "urgency": "medium", "needs_human": true, "account_id": null}}
+{"ticket_id": "T012", "text": "Someone called saying they were from PowerCo and asked for my card details. Is this a scam?", "label": {"intent": "account", "urgency": "high", "needs_human": true, "account_id": null}}
+{"ticket_id": "T013", "text": "What is the exit fee if I leave the Fixed 12 tariff early?", "label": {"intent": "tariff", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T014", "text": "Smart meter stopped sending readings two weeks ago. Account PC-100416.", "label": {"intent": "meter", "urgency": "medium", "needs_human": false, "account_id": "PC-100416"}}
+{"ticket_id": "T015", "text": "Please close my account, I'm moving abroad. PC-100453", "label": {"intent": "moving", "urgency": "low", "needs_human": false, "account_id": "PC-100453"}}
+{"ticket_id": "T016", "text": "Refund of $650 still not in my bank after 12 days!! PC-100490", "label": {"intent": "refund", "urgency": "medium", "needs_human": true, "account_id": "PC-100490"}}
+{"ticket_id": "T017", "text": "Lights keep flickering and then went off completely, baby at home, urgent", "label": {"intent": "outage", "urgency": "high", "needs_human": true, "account_id": null}}
+{"ticket_id": "T018", "text": "Can I pay by bank transfer instead of card?", "label": {"intent": "payment", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T019", "text": "How do I change my email address on my account?", "label": {"intent": "account", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T020", "text": "My father passed away, I need to take over his account. PC-100527", "label": {"intent": "account", "urgency": "medium", "needs_human": true, "account_id": "PC-100527"}}
+{"ticket_id": "T021", "text": "Is there a planned outage in the East region tomorrow?", "label": {"intent": "outage", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T022", "text": "The meter reading on my bill is wrong, I never used that much.", "label": {"intent": "meter", "urgency": "medium", "needs_human": false, "account_id": null}}
+{"ticket_id": "T023", "text": "Do you have a cheaper tariff for small flats?", "label": {"intent": "tariff", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T024", "text": "Got a final bill but I haven't moved yet?? PC-100564", "label": {"intent": "billing", "urgency": "medium", "needs_human": false, "account_id": "PC-100564"}}
+{"ticket_id": "T025", "text": "Please pay my refund into my daughter's account instead.", "label": {"intent": "refund", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T026", "text": "Can I get compensation, our power was off for 15 hours yesterday", "label": {"intent": "outage", "urgency": "medium", "needs_human": false, "account_id": null}}
+{"ticket_id": "T027", "text": "I want to join the priority register, I'm 72.", "label": {"intent": "account", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T028", "text": "Thanks for fixing my bill so quickly!", "label": {"intent": "other", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T029", "text": "Your app keeps crashing when I open Bills.", "label": {"intent": "other", "urgency": "low", "needs_human": false, "account_id": null}}
+{"ticket_id": "T030", "text": "We will be disconnected? I'm on the priority register and I'm behind on payments. PC-100601", "label": {"intent": "payment", "urgency": "high", "needs_human": true, "account_id": "PC-100601"}}
