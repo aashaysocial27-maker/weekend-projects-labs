@@ -1,0 +1,6 @@
+{"id": "T-1001", "customer": "Asha Rao", "email": "asha.rao@example.com", "order": "C-1042", "subject": "Charged twice", "body": "I was charged twice for order C-1042. When will I get the extra charge back?"}
+{"id": "T-1002", "customer": "Ben Ortiz", "email": "ben.ortiz@example.com", "order": "C-1077", "subject": "Where is my parcel?", "body": "My parcel for C-1077 was due last week and never arrived. It seems to be lost."}
+{"id": "T-1003", "customer": "Chen Wei", "email": "chen.wei@example.com", "order": "C-1103", "subject": "Blender stopped working", "body": "My Cartwheel blender from order C-1103 stopped working after 8 months. Is it under warranty?"}
+{"id": "T-1004", "customer": "Dana Kim", "email": "dana.kim@example.com", "order": "C-1120", "subject": "Refund status", "body": "My refund for C-1120 was approved on Monday. How long until the money is back?"}
+{"id": "T-1005", "customer": "Eli Novak", "email": "eli.novak@example.com", "order": "C-1131", "subject": "Return a lamp", "body": "I received a lamp with order C-1131 two weeks ago and don't want it. Can I still return it for a refund?"}
+{"id": "T-1006", "customer": "Farah Haddad", "email": "farah.haddad@example.com", "order": "C-1150", "subject": "Express delivery", "body": "If I order express before noon today, when will it arrive?"}
