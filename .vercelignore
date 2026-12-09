@@ -1,0 +1,7 @@
+tests/
+tools/
+docs/
+deploy/
+.github/
+**/__pycache__/
+*.db

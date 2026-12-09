@@ -12,6 +12,9 @@ dependencies = [
     "anthropic>=0.40", "tiktoken>=0.7",
 ]
 
+[tool.vercel]
+entrypoint = "app:app"
+
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 

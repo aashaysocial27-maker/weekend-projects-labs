@@ -104,7 +104,12 @@ docs/PLAN.md       the build plan
 
 ## Deploy
 
-In Google Cloud Shell:
+**Vercel** (connected to this repo): it runs `app.py` (`app:app`, set in `pyproject.toml`). Fine for a quick demo,
+with two limits of serverless hosting: demo data lives in the instance's `/tmp` and resets when the instance is
+recycled, and if a browser session is routed to a different instance mid-session, Gradio shows an error and you reload.
+Add `ANTHROPIC_API_KEY` in Vercel's environment variables to use Claude instead of the simulator.
+
+**Cloud Run** (the dependable option: one instance, session affinity). In Google Cloud Shell:
 
 ```bash
 git clone https://github.com/aashaysocial27-maker/weekend-projects-labs && bash weekend-projects-labs/deploy/cloudrun.sh
