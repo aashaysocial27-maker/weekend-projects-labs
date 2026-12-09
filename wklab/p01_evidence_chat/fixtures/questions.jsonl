@@ -1,0 +1,10 @@
+{"id": "q01", "question": "How long does a refund take once it is approved?", "gold": ["REF-v3-p2-2.1"], "expect": "5 business days"}
+{"id": "q02", "question": "I was charged twice for one order. When will the duplicate charge be reversed?", "gold": ["REF-v3-p2-2.2"], "expect": "3 business days"}
+{"id": "q03", "question": "How many days do I have to request a refund after delivery?", "gold": ["REF-v3-p1-1.2"], "expect": "30 days"}
+{"id": "q04", "question": "Is shipping free?", "gold": ["SHP-v2-p1-1.1"], "expect": "$50"}
+{"id": "q05", "question": "How fast is express delivery?", "gold": ["SHP-v2-p1-1.2"], "expect": "next business day"}
+{"id": "q06", "question": "What does the warranty on a Cartwheel blender cover?", "gold": ["WAR-v1-p1-1.1"], "expect": "manufacturing defects"}
+{"id": "q07", "question": "Can I return a gift card?", "gold": ["RTN-v1-p1-1.2"], "expect": "not refundable"}
+{"id": "q08", "question": "Will you match a competitor's lower price?", "gold": ["PRM-v1-p1-1.2"], "expect": "do not match"}
+{"id": "q09", "question": "Do you offer student discounts?", "gold": [], "expect": ""}
+{"id": "q10", "question": "Can I pay with cryptocurrency?", "gold": [], "expect": ""}
